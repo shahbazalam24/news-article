@@ -1,0 +1,35 @@
+.navbar {
+    background-color: #482c2c;
+    color: white;
+    padding: 14px;
+    border-radius: 12px 12px 0 0;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+.dots {
+    color: #b9a5a5;
+    margin-right: 10px;
+    font-size: 15px;
+}
+h1{
+    color: blue;
+    text-shadow: 2px 2px 2px;
+}
+p::first-letter{
+    color: blue;
+}
+p::first-line{
+    color: purple;
+}
+button{
+    color: blue;
+}
+button{
+    color: blue;
+}
+h6{
+   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
